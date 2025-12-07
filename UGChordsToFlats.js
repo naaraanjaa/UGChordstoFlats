@@ -47,7 +47,7 @@ function deactivateMouseEvents(chordEl) {
 // Sharp chords are replaced by their enharmonic flat chord,
 // considering both the fundamental and the bass note, if any.
 function sharp2flat() {
-    const CHORD_CLASS = "_3L0Da"; // _3f5kI
+    const CHORD_CLASS = "iGhjU";
 
     var chordEls = document.getElementsByClassName(CHORD_CLASS);
     for (var i = 0; i < chordEls.length; i++) {
@@ -59,3 +59,4 @@ function sharp2flat() {
 }
 
 sharp2flat();
+
